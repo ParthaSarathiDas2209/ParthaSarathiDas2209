@@ -6,7 +6,7 @@ I'm interested in Java backend and full-stack web development. I enjoy building 
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Graduate (BCA).
+- 🎓 Computer Application Graduate (BCA).
 - 💼 Former Software Development Intern at ITJOBXS.
 - ☕ Interested in backend development using Java and Spring Boot.
 - 🌐 Exploring full-stack development with React.js and Spring Boot.
